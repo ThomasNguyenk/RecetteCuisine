@@ -1,0 +1,445 @@
+{
+  "France": [
+    {
+      "id": "france-boeuf-bourguignon",
+      "name": "Bœuf Bourguignon",
+      "description": "Plat traditionnel français à base de bœuf mijoté dans du vin rouge avec des légumes. Étapes : 1. Faire revenir la viande et les lardons. 2. Ajouter les oignons, carottes et champignons. 3. Mouiller avec le vin rouge et le bouillon. 4. Laisser mijoter à feu doux.",
+      "cookingTime": "3h de cuisson",
+      "temperature": "180°C (four)",
+      "category": "Européenne",
+      "image": "https://newsgeet.com/wp-content/uploads/2025/02/Boeuf-Bourguignon-Traditionnel-Une-Recette-Authentique-et-Gourmande.jpg",
+      "servings": 4,
+      "ingredients": ["800g|de bœuf (paleron ou joue)", "200g|de lardons", "20|petits oignons", "300g|de champignons de Paris", "50cl|de vin rouge bourguignon", "2|carottes", "2|gousses d'ail", "1|bouquet garni", "||Sel et poivre"]
+    },
+    {
+      "id": "france-ratatouille",
+      "name": "Ratatouille",
+      "description": "Spécialité provençale à base de légumes mijotés. Étapes : 1. Faire revenir les aubergines et courgettes. 2. Ajouter les poivrons et tomates. 3. Assaisonner avec herbes de Provence. 4. Cuire à couvert 40 minutes.",
+      "cookingTime": "1h30 de cuisson",
+      "temperature": "160°C (four)",
+      "category": "Européenne",
+      "image": "https://www.idee-cuisine.fr/wp-content/uploads/2022/08/Ratatouille-scaled.jpg",
+      "servings": 4,
+      "ingredients": ["1|aubergine", "2|courgettes", "2|poivrons (rouge et vert)", "4|tomates", "1|oignon", "2|gousses d'ail", "||Herbes de Provence", "||Huile d'olive"]
+    },
+    {
+      "id": "france-quiche-lorraine",
+      "name": "Quiche Lorraine",
+      "description": "Tarte salée avec lardons, œufs et crème fraîche. Étapes : 1. Préparer la pâte brisée. 2. Faire revenir les lardons. 3. Mélanger œufs et crème. 4. Cuire 30 minutes au four.",
+      "cookingTime": "45 minutes",
+      "temperature": "180°C (four)",
+      "category": "Européenne",
+      "image": "https://media.foodspring.com/magazine/public/uploads/2020/11/protein_quiche_rezept.jpg",
+      "servings": 4,
+      "ingredients": ["1|pâte brisée", "200g|de lardons", "3|œufs", "20cl|de crème fraîche", "20cl|de lait", "100g|de fromage râpé", "||Muscade", "||Sel et poivre"]
+    },
+    {
+      "id": "france-coq-au-vin",
+      "name": "Coq au Vin",
+      "description": "Poulet mijoté dans du vin rouge avec champignons et oignons. Étapes : 1. Faire revenir le poulet. 2. Ajouter oignons et champignons. 3. Mouiller avec vin et bouillon. 4. Cuire 1h30 à feu doux.",
+      "cookingTime": "2h30 de cuisson",
+      "temperature": "160°C (four)",
+      "category": "Européenne",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/30/2012/01/coq-au-vin-3740fe3.jpg",
+      "servings": 4,
+      "ingredients": ["1|coq coupé en morceaux", "75cl|de vin rouge", "200g|de champignons", "150g|de lardons", "20|petits oignons", "2|gousses d'ail", "1|bouquet garni", "||Farine"]
+    },
+    {
+      "id": "france-soupe-oignon",
+      "name": "Soupe à l'oignon",
+      "description": "Soupe traditionnelle française à base d'oignons caramélisés. Étapes : 1. Faire caraméliser les oignons. 2. Ajouter le bouillon. 3. Porter à ébullition. 4. Ajouter croûtons et fromage gratiné.",
+      "cookingTime": "1h de préparation",
+      "temperature": "Cuisson à feu moyen",
+      "category": "Européenne",
+      "image": "https://img.passeportsante.net/1200x675/2021-05-13/i107326-.webp",
+      "servings": 4,
+      "ingredients": ["1kg|d'oignons", "50g|de beurre", "1l|de bouillon de bœuf", "1|baguette", "100g|de fromage râpé", "1|verre de vin blanc", "||Sel et poivre"]
+    }
+  ],
+  "Italie": [
+    {
+      "id": "italie-risotto-champignons",
+      "name": "Risotto aux Champignons",
+      "description": "Riz crémeux italien cuit avec des champignons et du parmesan. Étapes : 1. Faire revenir les champignons. 2. Ajouter le riz. 3. Mouiller progressivement avec du bouillon. 4. Incorporer le parmesan.",
+      "cookingTime": "30 minutes",
+      "temperature": "Cuisson à feu moyen",
+      "category": "Européenne",
+      "image": "https://images.ricardocuisine.com/services/recipes/portrait-risotto-mush.jpg",
+      "servings": 4,
+      "ingredients": ["300g|de riz Arborio", "200g|de champignons variés", "1|oignon", "1|verre de vin blanc sec", "1l|de bouillon de volaille", "50g|de parmesan", "||Beurre"]
+    },
+    {
+      "id": "italie-lasagnes",
+      "name": "Lasagnes Bolognaises",
+      "description": "Pâtes feuilletées avec sauce bolognaise et béchamel. Étapes : 1. Préparer la bolognaise. 2. Préparer la béchamel. 3. Alterner couches de pâtes, sauces. 4. Cuire 40 minutes au four.",
+      "cookingTime": "1h15",
+      "temperature": "180°C (four)",
+      "category": "Européenne",
+      "image": "https://www.lacuisineitalienne.fr/wp-content/uploads/2013/04/recette-italienne-lasagne-a-la-bolognaise.jpg",
+      "servings": 6,
+      "ingredients": ["250g|de pâtes à lasagnes", "500g|de viande hachée", "1|oignon", "2|gousses d'ail", "50cl|de sauce tomate", "50g|de parmesan", "50g|de beurre", "50g|de farine", "50cl|de lait"]
+    },
+    {
+      "id": "italie-tiramisu",
+      "name": "Tiramisu",
+      "description": "Dessert italien à base de mascarpone et café. Étapes : 1. Tremper les biscuits dans le café. 2. Monter la crème mascarpone. 3. Alterner couches de biscuits et crème. 4. Saupoudrer de cacao.",
+      "cookingTime": "30 minutes (plus 4h au frigo)",
+      "temperature": "Aucune cuisson",
+      "category": "Européenne",
+      "image": "https://assets.afcdn.com/story/20190318/1338284_w4000h2980cx2000cy3000cxt0cyt1620cxb4000cyb4600.jpg",
+      "servings": 6,
+      "ingredients": ["3|œufs", "100g|de sucre", "250g|de mascarpone", "24|biscuits à la cuillère", "20cl|de café fort", "2|c. à soupe de cacao", "||Amaretto (optionnel)"]
+    },
+    {
+      "id": "italie-osso-buco",
+      "name": "Osso Buco",
+      "description": "Tradition milanaise de jarret de veau braisé avec gremolata. Étapes : 1. Faire revenir la viande. 2. Ajouter vin blanc et bouillon. 3. Cuire 2h à feu doux. 4. Ajouter gremolata avant service.",
+      "cookingTime": "2h30 de cuisson",
+      "temperature": "160°C (four)",
+      "category": "Européenne",
+      "image": "https://www.la-viande.fr/sites/default/files/styles/slider_recettes/public/recettes/images/Osso%20buco%20con%20gremolata-la-viande.fr_.jpg",
+      "servings": 4,
+      "ingredients": ["4|tranches de jarret de veau", "1|verre de vin blanc", "2|carottes", "1|branche de céleri", "1|oignon", "400g|de tomates pelées", "||Zeste de citron", "||Persil et ail pour la gremolata"]
+    },
+    {
+      "id": "italie-saltimbocca",
+      "name": "Saltimbocca",
+      "description": "Escalopes de veau avec jambon cru et sauge. Étapes : 1. Préparer les escalopes. 2. Ajouter jambon et sauge. 3. Faire revenir à la poêle. 4. Déglacer au vin blanc.",
+      "cookingTime": "20 minutes",
+      "temperature": "Cuisson à feu vif",
+      "category": "Européenne",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5cGTo4QKuQE5bOxWG8jknSI53dSCZNw-4MA&s",
+      "servings": 4,
+      "ingredients": ["4|escalopes de veau", "8|tranches de jambon cru", "8|feuilles de sauge", "50g|de beurre", "10cl|de vin blanc", "||Farine", "||Sel et poivre"]
+    }
+  ],
+  "Japon": [
+    {
+      "id": "japon-ramen",
+      "name": "Ramen",
+      "description": "Soupe japonaise avec nouilles, bouillon et garnitures variées. Étapes : 1. Préparer le bouillon. 2. Cuire les nouilles. 3. Préparer les garnitures. 4. Assembler et servir.",
+      "cookingTime": "40 minutes",
+      "temperature": "Cuisson à feu vif",
+      "category": "Asiatique",
+      "image": "https://media.foodspring.com/magazine/public/uploads/2022/03/March-2022-foodspring-205.jpg",
+      "servings": 2,
+      "ingredients": ["200g|de nouilles ramen", "1l|de bouillon de poulet", "2|c. à soupe de miso", "2|œufs mollets", "200g|de porc (chashu)", "||Pousses de bambou", "||Oignon vert", "||Nori"]
+    },
+    {
+      "id": "japon-sushi",
+      "name": "Sushi",
+      "description": "Bouchées de riz vinaigré avec poisson cru et légumes. Étapes : 1. Préparer le riz. 2. Préparer les garnitures. 3. Former les sushis. 4. Servir avec wasabi et gingembre.",
+      "cookingTime": "1h",
+      "temperature": "Aucune cuisson",
+      "category": "Asiatique",
+      "image": "https://www.bibamagazine.fr/wp-content/uploads/biba/2015/03/Il-n-y-a-pas-que-les-sushis-dans-la-cuisine-japonaise.jpg",
+      "servings": 4,
+      "ingredients": ["300g|de riz à sushi", "200g|de saumon frais", "1|concombre", "1|avocat", "10|feuilles de nori", "||Vinaigre de riz", "||Wasabi", "||Gingembre mariné"]
+    },
+    {
+      "id": "japon-tempura",
+      "name": "Tempura",
+      "description": "Beignets légers de légumes et fruits de mer. Étapes : 1. Préparer la pâte. 2. Couper les ingrédients. 3. Tremper et frire. 4. Égoutter et servir avec sauce.",
+      "cookingTime": "30 minutes",
+      "temperature": "180°C (friture)",
+      "category": "Asiatique",
+      "image": "https://www.rustica.fr/images/tempura-crevettes.jpg",
+      "servings": 4,
+      "ingredients": ["200g|de farine", "1|œuf", "30cl|d'eau glacée", "1|aubergine", "1|poivron", "200g|de crevettes", "||Huile de friture"]
+    },
+    {
+      "id": "japon-okonomiyaki",
+      "name": "Okonomiyaki",
+      "description": "Galette japonaise garnie selon les goûts. Étapes : 1. Préparer la pâte. 2. Ajouter les garnitures. 3. Cuire à la poêle. 4. Ajouter les toppings.",
+      "cookingTime": "35 minutes",
+      "temperature": "Cuisson à feu moyen",
+      "category": "Asiatique",
+      "image": "https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?auto=format&fit=crop&w=800&q=80",
+      "servings": 2,
+      "ingredients": ["200g|de farine", "1/4|de chou", "2|œufs", "100g|de porc ou fruits de mer", "2|c. à soupe de sauce okonomiyaki", "1|c. à soupe de mayonnaise", "||Flocons de bonite"]
+    },
+    {
+      "id": "japon-miso-shiru",
+      "name": "Miso Shiru",
+      "description": "Soupe traditionnelle japonaise au miso. Étapes : 1. Préparer le dashi. 2. Ajouter la pâte miso. 3. Ajouter tofu et algues. 4. Servir chaud.",
+      "cookingTime": "20 minutes",
+      "temperature": "Cuisson à feu moyen",
+      "category": "Asiatique",
+      "image": "https://www.takeaway.com/be-fr/foodwiki/uploads/sites/3/2018/03/soupe-miso.jpg",
+      "servings": 4,
+      "ingredients": ["1l|de dashi (bouillon)", "3|c. à soupe de pâte miso", "100g|de tofu", "1|oignon vert", "5g|d'algues wakame", "||Champignons shiitake"]
+    }
+  ],
+  "Espagne": [
+    {
+      "id": "espagne-tortilla",
+      "name": "Tortilla Española",
+      "description": "L'omelette espagnole traditionnelle aux pommes de terre et oignons, épaisse et moelleuse.",
+      "cookingTime": "30 minutes",
+      "temperature": "Feu moyen",
+      "category": "Européenne",
+      "image": "https://www.spanish-food.org/images/tapas-tortilla-3.jpg",
+      "servings": 4,
+      "ingredients": ["6|œufs", "3|pommes de terre", "1|oignon", "||Huile d'olive", "||Sel"]
+    },
+    {
+      "id": "espagne-gazpacho",
+      "name": "Gazpacho",
+      "description": "Soupe froide andalouse à base de tomates et légumes. Étapes : 1. Mixer les légumes. 2. Ajouter huile et vinaigre. 3. Filtrer. 4. Réserver au frais avant service.",
+      "cookingTime": "20 minutes (préparation)",
+      "temperature": "Servi froid",
+      "category": "Européenne",
+      "image": "https://assets.afcdn.com/recipe/20160705/8484_w1024h576c1cx1544cy1050.jpg",
+      "servings": 4,
+      "ingredients": ["1kg|de tomates bien mûres", "1|poivron vert", "1|concombre", "1|gousse d'ail", "3|tranches de pain rassis", "||Vinaigre de Xérès", "||Huile d'olive"]
+    },
+    {
+      "id": "espagne-patatas-bravas",
+      "name": "Patatas Bravas",
+      "description": "Pommes de terre frites avec sauce tomate épicée et aïoli. Étapes : 1. Couper les pommes de terre. 2. Faire frire. 3. Préparer les sauces. 4. Servir chaud.",
+      "cookingTime": "25 minutes",
+      "temperature": "180°C (friture)",
+      "category": "Européenne",
+      "image": "https://www.goya.com/wp-content/uploads/2023/10/spicy-potatoes.jpg",
+      "servings": 4,
+      "ingredients": ["1kg|de pommes de terre", "2|gousses d'ail", "200ml|de sauce tomate", "1|c. à café de piment de Cayenne", "100ml|de mayonnaise", "||Huile de friture", "||Persil"]
+    },
+    {
+      "id": "espagne-churros",
+      "name": "Churros con Chocolate",
+      "description": "Beignets allongés et croustillants, servis avec un chocolat chaud épais.",
+      "cookingTime": "30 minutes",
+      "temperature": "180°C (friture)",
+      "category": "Européenne",
+      "image": "https://www.topinfoalicante.com/wp-content/uploads/2021/04/CHURROS-2.jpg",
+      "servings": 4,
+      "ingredients": ["250g|de farine", "250ml|d'eau", "1|pincée de sel", "100g|de chocolat noir", "200ml|de lait", "1|c. à soupe de maïzena", "||Sucre en poudre", "||Huile de friture"]
+    }
+  ],
+  "Thaïlande": [
+    {
+      "id": "thailande-pad-thai",
+      "name": "Pad Thai",
+      "description": "Nouilles de riz sautées avec une sauce aigre-douce. Étapes : 1. Faire tremper les nouilles. 2. Faire revenir les ingrédients. 3. Ajouter la sauce. 4. Servir avec cacahuètes.",
+      "cookingTime": "25 minutes",
+      "temperature": "Cuisson à feu vif",
+      "category": "Asiatique",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80",
+      "servings": 2,
+      "ingredients": ["200g|de nouilles de riz", "150g|de crevettes", "100g|de tofu ferme", "2|œufs", "3|c. à soupe de sauce tamarin", "2|c. à soupe de nuoc mam", "||Germes de soja", "||Cacahuètes concassées"]
+    },
+    {
+      "id": "thailande-tom-yum",
+      "name": "Tom Yum",
+      "description": "Soupe thaïlandaise aigre-piquante aux crevettes. Étapes : 1. Préparer le bouillon. 2. Ajouter les épices. 3. Ajouter les crevettes. 4. Servir avec coriandre.",
+      "cookingTime": "25 minutes",
+      "temperature": "Cuisson à feu vif",
+      "category": "Asiatique",
+      "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=800&q=80",
+      "servings": 2,
+      "ingredients": ["300g|de crevettes", "1l|de bouillon de poulet", "2|citrons kaffir", "3|tranches de galanga", "2|tiges de citronnelle", "5|feuilles de combava", "3|c. à soupe de pâte de piment", "||Coriandre fraîche"]
+    }
+  ],
+  "Inde": [
+    {
+      "id": "inde-butter-chicken",
+      "name": "Butter Chicken",
+      "description": "Poulet mariné dans une sauce crémeuse au beurre et aux épices. Étapes : 1. Mariner le poulet. 2. Griller le poulet. 3. Préparer la sauce. 4. Mélanger et servir.",
+      "cookingTime": "1h15 (dont 30min de marinade)",
+      "temperature": "200°C (four)",
+      "category": "Asiatique",
+      "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80",
+      "servings": 4,
+      "ingredients": ["800g|de poulet", "200ml|de crème fraîche", "100g|de beurre", "2|c. à soupe de pâte de tandoori", "1|c. à café de garam masala", "1|boîte de tomates concassées", "||Coriandre fraîche"]
+    }
+  ],
+  "Maroc": [
+    {
+      "id": "maroc-tagine-agneau",
+      "name": "Tagine d'Agneau",
+      "description": "Ragoût d'agneau aux pruneaux et amandes, cuit dans un plat en terre. Étapes : 1. Faire revenir la viande. 2. Ajouter les épices. 3. Ajouter les pruneaux. 4. Cuire lentement.",
+      "cookingTime": "2h30 de cuisson",
+      "temperature": "160°C (four)",
+      "category": "Africaine",
+      "image": "https://www.la-cuisine-marocaine.com/photos-recettes/tajine-agneau-rapide.jpg",
+      "servings": 4,
+      "ingredients": ["1kg|d'épaule d'agneau", "200g|de pruneaux", "100g|d'amandes effilées", "2|oignons", "1|c. à café de cannelle", "1|c. à café de gingembre", "1|pincée de safran", "||Miel"]
+    },
+    {
+      "id": "maroc-couscous-royal",
+      "name": "Couscous Royal",
+      "description": "Couscous aux sept légumes avec viandes variées. Étapes : 1. Préparer la semoule. 2. Cuire les légumes. 3. Cuire les viandes. 4. Assembler et servir.",
+      "cookingTime": "2h30 de préparation",
+      "temperature": "Cuisson à feu doux",
+      "category": "Africaine",
+      "image": "https://www.madrange.fr/wp-content/uploads/2019/04/couscous-royal-poulet-merguez-2023.jpg",
+      "servings": 6,
+      "ingredients": ["500g|de semoule fine", "4|pilons de poulet", "4|merguez", "4|boulettes de viande", "2|courgettes", "2|navets", "3|carottes", "1|potiron", "||Ras el hanout"]
+    }
+  ],
+  "Mexique": [
+    {
+      "id": "mexique-mole-poblano",
+      "name": "Mole Poblano",
+      "description": "Sauce complexe aux piments et chocolat servie avec de la dinde.",
+      "cookingTime": "3h de cuisson",
+      "temperature": "150°C (four)",
+      "category": "Américaine",
+      "image": "https://keviniscooking.com/wp-content/uploads/2023/07/Oaxacan-Turkey-Mole-Poblano-square.jpg",
+      "servings": 6,
+      "ingredients": ["1|dinde coupée en morceaux", "5|piments ancho", "3|piments pasilla", "50g|de chocolat noir", "1|banane plantain", "20|amandes", "1|c. à café de cannelle"]
+    }
+  ],
+  "Liban": [
+    {
+      "id": "liban-fattoush",
+      "name": "Fattoush",
+      "description": "Salade libanaise avec pain grillé et sumac. Étapes : 1. Couper les légumes. 2. Griller le pain. 3. Préparer la vinaigrette. 4. Tout mélanger.",
+      "cookingTime": "15 minutes",
+      "temperature": "Servi froid",
+      "category": "Moyen-Orient",
+      "image": "https://www.fooddolls.com/wp-content/uploads/2023/08/Fattoush0413.jpg",
+      "servings": 4,
+      "ingredients": ["2|concombres", "4|tomates", "1|poivron vert", "1|oignon rouge", "2|tranches de pain pita", "1|c. à soupe de sumac", "||Menthe fraîche", "||Jus de citron"]
+    }
+  ],
+  "Grèce": [
+    {
+      "id": "grece-moussaka",
+      "name": "Moussaka",
+      "description": "Gratin d'aubergines, viande hachée et béchamel. Étapes : 1. Faire revenir les aubergines. 2. Préparer la viande. 3. Faire la béchamel. 4. Assembler et gratiner.",
+      "cookingTime": "1h45 de cuisson",
+      "temperature": "180°C (four)",
+      "category": "Européenne",
+      "image": "https://assets.tmecosys.com/image/upload/t_web767x639/img/recipe/ras/Assets/E1B3D92D-2117-4C0F-A306-0BA4CD84E95D/Derivates/90fcefef-4b29-4cf7-b1ad-7aa4faf9b5e8.jpg",
+      "servings": 6,
+      "ingredients": ["2|aubergines", "500g|de viande hachée", "2|tomates", "1|oignon", "50g|de parmesan", "50g|de beurre", "50g|de farine", "50cl|de lait"]
+    }
+  ],
+  "Chine": [
+    {
+      "id": "chine-canard-laque",
+      "name": "Canard Laqué",
+      "description": "Canard rôti avec une peau croustillante et sucrée. Étapes : 1. Préparer le canard. 2. Appliquer la laque. 3. Faire rôtir. 4. Servir avec crêpes.",
+      "cookingTime": "2h (dont 1h de marinade)",
+      "temperature": "200°C (four)",
+      "category": "Asiatique",
+      "image": "https://assets.afcdn.com/recipe/20210112/117115_w1024h1024c1cx2391cy2325cxt0cyt0cxb5760cyb3840.webp",
+      "servings": 4,
+      "ingredients": ["1|canard", "4|c. à soupe de miel", "2|c. à soupe de sauce soja", "1|c. à café de cinq épices", "||Gingembre", "||Oignons nouveaux"]
+    }
+  ],
+  "Vietnam": [
+    {
+      "id": "vietnam-pho-bo",
+      "name": "Pho Bo",
+      "description": "Soupe vietnamienne avec bouillon de bœuf et nouilles de riz. Étapes : 1. Préparer le bouillon. 2. Faire tremper les nouilles. 3. Couper la viande. 4. Assembler et servir.",
+      "cookingTime": "4h (pour le bouillon)",
+      "temperature": "Cuisson à feu doux",
+      "category": "Asiatique",
+      "image": "https://rezepte.lemenu.ch/images/promo_images/spree/tx_netvlmerdb_recipes/000/011/889/promo/LM202203_33.jpg",
+      "servings": 4,
+      "ingredients": ["300g|de flanc de bœuf", "200g|de nouilles de riz", "1|oignon", "1|morceau de gingembre", "2|étoiles de badiane", "1|bâton de cannelle", "||Coriandre", "||Pousses de soja"]
+    },
+    {
+      "id": "vietnam-banh-giay",
+      "name": "Bánh Giầy",
+      "description": "Gâteau traditionnel vietnamien à base de riz gluant. Étapes : 1. Mélanger les farines. 2. Ajouter l'eau bouillante. 3. Malaxer la pâte. 4. Cuire à la vapeur 10 minutes.",
+      "cookingTime": "1h30 (incluant repos)",
+      "temperature": "Cuisson à la vapeur",
+      "category": "Asiatique",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/B%C3%A1nh_gi%E1%BA%A7y_gi%C3%B2_2.jpg/250px-B%C3%A1nh_gi%E1%BA%A7y_gi%C3%B2_2.jpg",
+      "servings": 8,
+      "ingredients": ["800g|de farine de riz gluant", "20g|de farine de riz", "10g|de sel", "10g|de sucre", "4|c. à soupe d'huile", "640g|d'eau bouillante"]
+    }
+  ],
+  "États-Unis": [
+    {
+      "id": "etats-unis-mac-cheese",
+      "name": "Mac & Cheese",
+      "description": "Macaronis au fromage fondant, spécialité américaine. Étapes : 1. Cuire les pâtes. 2. Faire la sauce au fromage. 3. Mélanger. 4. Gratiner au four.",
+      "cookingTime": "45 minutes",
+      "temperature": "200°C (four)",
+      "category": "Américaine",
+      "image": "https://www.fromages-et-vins-de-savoie.fr/wp-content/uploads/2020/02/lobster-mac-and-cheese-mama-stortinis-restaurants02.png",
+      "servings": 4,
+      "ingredients": ["300g|de macaronis", "200g|de cheddar", "100g|de parmesan", "50g|de beurre", "50g|de farine", "50cl|de lait", "||Chapelure"]
+    }
+  ],
+  "Brésil": [
+    {
+      "id": "bresil-feijoada",
+      "name": "Feijoada",
+      "description": "Ragoût brésilien de haricots noirs avec viandes. Étapes : 1. Faire tremper les haricots. 2. Cuire avec les viandes. 3. Préparer les accompagnements. 4. Servir chaud.",
+      "cookingTime": "3h de cuisson",
+      "temperature": "Cuisson à feu doux",
+      "category": "Américaine",
+      "image": "https://i0.wp.com/les-toquets.fr/wp-content/uploads/2023/03/Untitled3.jpeg",
+      "servings": 6,
+      "ingredients": ["500g|de haricots noirs", "300g|de saucisse fumée", "200g|de lard", "200g|de viande séchée", "2|feuilles de laurier", "3|gousses d'ail", "||Farofa"]
+    }
+  ],
+  "Sénégal": [
+    {
+      "id": "senegal-thieboudienne",
+      "name": "Thiéboudienne",
+      "description": "Plat national sénégalais à base de riz, de poisson et de légumes.",
+      "cookingTime": "1h45 de préparation",
+      "temperature": "Cuisson à feu moyen",
+      "category": "Africaine",
+      "image": "https://www.cfa-espace-concours.fr/wp-content/uploads/2023/03/recette-thieboudienne-scaled.jpg",
+      "servings": 6,
+      "ingredients": ["500g|de riz brisé", "1|poisson entier (carpe ou thiof)", "3|tomates", "1|aubergine", "1|patate douce", "2|carottes", "1|chou", "3|c. à soupe d'huile de palme", "||Piment et épices"]
+    },
+    {
+      "id": "senegal-poulet-yassa",
+      "name": "Poulet Yassa",
+      "description": "Poulet mariné au citron et oignons, spécialité de Casamance.",
+      "cookingTime": "1h (plus 2h de marinade)",
+      "temperature": "Cuisson à feu vif",
+      "category": "Africaine",
+      "image": "https://img.hellofresh.com/f_auto,fl_lossy,q_auto,w_1200/hellofresh_s3/image/HF210825_R212_W41_FR_QFR29803809-1_KB_Main_low-98fd3f41.jpg",
+      "servings": 4,
+      "ingredients": ["1|poulet coupé en morceaux", "6|oignons", "6|citrons", "4|c. à soupe de moutarde", "3|gousses d'ail", "||Piment", "||Huile végétale"]
+    }
+  ],
+  "Mali": [
+    {
+      "id": "mali-maafe",
+      "name": "Maafe",
+      "description": "Ragoût de viande en sauce arachide, plat traditionnel d'Afrique de l'Ouest.",
+      "cookingTime": "1h15 de cuisson",
+      "temperature": "Cuisson à feu doux",
+      "category": "Africaine",
+      "image": "https://static01.nyt.com/images/2022/11/02/dining/26komolaferex-maafe/merlin_215042799_bc2aa535-f2b8-4897-aa66-e8e48813a953-threeByTwoMediumAt2X.jpg",
+      "servings": 4,
+      "ingredients": ["500g|de bœuf ou poulet", "200g|de pâte d'arachide", "3|tomates", "2|oignons", "2|carottes", "1|patate douce", "2|gousses d'ail", "||Piment"]
+    }
+  ],
+  "Corée du Sud": [
+    {
+      "id": "coree-bibimbap",
+      "name": "Bibimbap",
+      "description": "Riz mélangé avec légumes sautés, viande et œuf, spécialité coréenne.",
+      "cookingTime": "40 minutes",
+      "temperature": "Cuisson séparée des ingrédients",
+      "category": "Asiatique",
+      "image": "https://www.judyjoo.com/siteimages/recipes/resized/bibimbap-800@2x.png",
+      "servings": 2,
+      "ingredients": ["300g|de riz", "200g|de bœuf haché", "1|carotte", "1|concombre", "100g|de pousses de soja", "1|œuf", "2|c. à soupe de pâte de piment", "||Graines de sésame"]
+    }
+  ],
+  "Indonésie": [
+    {
+      "id": "indonesie-satay",
+      "name": "Satay",
+      "description": "Brochettes de viande marinée avec sauce cacahuète. Étapes : 1. Mariner la viande. 2. Enfiler sur des brochettes. 3. Griller. 4. Servir avec sauce.",
+      "cookingTime": "30 minutes (plus 2h de marinade)",
+      "temperature": "Cuisson au grill",
+      "category": "Asiatique",
+      "image": "https://img.cuisineaz.com/1024x576/2016/03/02/i4593-brochettes-de-poulet-satay.webp",
+      "servings": 4,
+      "ingredients": ["500g|de poulet ou bœuf", "100g|de cacahuètes", "2|c. à soupe de sauce soja", "1|c. à café de curcuma", "2|gousses d'ail", "1|morceau de gingembre", "||Bâtonnets de bambou"]
+    }
+  ]
+}
